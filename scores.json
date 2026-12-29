@@ -1,58 +1,58 @@
 {
   "title": "EntityBench Scores · Drama_generation (English Neon XHigh)",
-  "generated_at": "2026-12-29 17:24",
+  "generated_at": "2026-12-30 05:54",
   "harness_name": "drama_en_xhigh_6cases",
   "harness_label": "Drama_generation (gemini-4-neon-xhigh, effort=xhigh) [drama_en_xhigh_6cases]",
   "pillars": "Pillar 1 (VBench) + Pillar 2 (GroundingDINO / CLIP / DINOv2 Cross-Shot Consistency)",
   "agg_primary": {
     "Overall": {
-      "n_episodes": 2,
-      "n_shots": 25,
+      "n_episodes": 3,
+      "n_shots": 75,
       "metrics": {
         "subject_consistency": {
-          "mean": 0.9494,
-          "n": 2,
-          "total": 2
+          "mean": 0.951,
+          "n": 3,
+          "total": 3
         },
         "temporal_flickering": {
-          "mean": 0.9911,
-          "n": 2,
-          "total": 2
+          "mean": 0.9877,
+          "n": 3,
+          "total": 3
         },
         "motion_smoothness": {
-          "mean": 0.9954,
-          "n": 2,
-          "total": 2
+          "mean": 0.9948,
+          "n": 3,
+          "total": 3
         },
         "dynamic_degree": {
-          "mean": 0.3667,
-          "n": 2,
-          "total": 2
+          "mean": 0.5244,
+          "n": 3,
+          "total": 3
         },
         "aesthetic_quality": {
-          "mean": 0.5972,
-          "n": 2,
-          "total": 2
+          "mean": 0.6131,
+          "n": 3,
+          "total": 3
         },
         "imaging_quality": {
-          "mean": 64.41,
-          "n": 2,
-          "total": 2
+          "mean": 63.54,
+          "n": 3,
+          "total": 3
         },
         "cs_face": {
-          "mean": 0.7176,
-          "n": 2,
-          "total": 2
+          "mean": 0.6987,
+          "n": 3,
+          "total": 3
         },
         "cs_object": {
-          "mean": 0.8527,
-          "n": 2,
-          "total": 2
+          "mean": 0.8229,
+          "n": 3,
+          "total": 3
         },
         "cs_transition_boundary": {
-          "mean": 0.3314,
-          "n": 2,
-          "total": 2
+          "mean": 0.3796,
+          "n": 3,
+          "total": 3
         }
       }
     },
@@ -157,57 +157,108 @@
           "total": 1
         }
       }
+    },
+    "Hard": {
+      "n_episodes": 1,
+      "n_shots": 50,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9541,
+          "n": 1,
+          "total": 1
+        },
+        "temporal_flickering": {
+          "mean": 0.9809,
+          "n": 1,
+          "total": 1
+        },
+        "motion_smoothness": {
+          "mean": 0.9936,
+          "n": 1,
+          "total": 1
+        },
+        "dynamic_degree": {
+          "mean": 0.84,
+          "n": 1,
+          "total": 1
+        },
+        "aesthetic_quality": {
+          "mean": 0.6449,
+          "n": 1,
+          "total": 1
+        },
+        "imaging_quality": {
+          "mean": 61.8,
+          "n": 1,
+          "total": 1
+        },
+        "cs_face": {
+          "mean": 0.6608,
+          "n": 1,
+          "total": 1
+        },
+        "cs_object": {
+          "mean": 0.7633,
+          "n": 1,
+          "total": 1
+        },
+        "cs_transition_boundary": {
+          "mean": 0.4759,
+          "n": 1,
+          "total": 1
+        }
+      }
     }
   },
   "agg_all": {
     "Overall": {
-      "n_episodes": 4,
-      "n_shots": 50,
+      "n_episodes": 5,
+      "n_shots": 100,
       "metrics": {
         "subject_consistency": {
-          "mean": 0.9567,
-          "n": 4,
-          "total": 4
+          "mean": 0.9562,
+          "n": 5,
+          "total": 5
         },
         "temporal_flickering": {
-          "mean": 0.988,
-          "n": 4,
-          "total": 4
+          "mean": 0.9866,
+          "n": 5,
+          "total": 5
         },
         "motion_smoothness": {
-          "mean": 0.995,
-          "n": 4,
-          "total": 4
+          "mean": 0.9947,
+          "n": 5,
+          "total": 5
         },
         "dynamic_degree": {
-          "mean": 0.4,
-          "n": 4,
-          "total": 4
+          "mean": 0.488,
+          "n": 5,
+          "total": 5
         },
         "aesthetic_quality": {
-          "mean": 0.6165,
-          "n": 4,
-          "total": 4
+          "mean": 0.6222,
+          "n": 5,
+          "total": 5
         },
         "imaging_quality": {
-          "mean": 68.51,
-          "n": 4,
-          "total": 4
+          "mean": 67.17,
+          "n": 5,
+          "total": 5
         },
         "cs_face": {
-          "mean": 0.7148,
-          "n": 4,
-          "total": 4
+          "mean": 0.704,
+          "n": 5,
+          "total": 5
         },
         "cs_object": {
-          "mean": 0.8535,
-          "n": 4,
-          "total": 4
+          "mean": 0.8354,
+          "n": 5,
+          "total": 5
         },
         "cs_transition_boundary": {
-          "mean": 0.4202,
-          "n": 4,
-          "total": 4
+          "mean": 0.4313,
+          "n": 5,
+          "total": 5
         }
       }
     },
@@ -310,6 +361,57 @@
           "mean": 0.4306,
           "n": 2,
           "total": 2
+        }
+      }
+    },
+    "Hard": {
+      "n_episodes": 1,
+      "n_shots": 50,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9541,
+          "n": 1,
+          "total": 1
+        },
+        "temporal_flickering": {
+          "mean": 0.9809,
+          "n": 1,
+          "total": 1
+        },
+        "motion_smoothness": {
+          "mean": 0.9936,
+          "n": 1,
+          "total": 1
+        },
+        "dynamic_degree": {
+          "mean": 0.84,
+          "n": 1,
+          "total": 1
+        },
+        "aesthetic_quality": {
+          "mean": 0.6449,
+          "n": 1,
+          "total": 1
+        },
+        "imaging_quality": {
+          "mean": 61.8,
+          "n": 1,
+          "total": 1
+        },
+        "cs_face": {
+          "mean": 0.6608,
+          "n": 1,
+          "total": 1
+        },
+        "cs_object": {
+          "mean": 0.7633,
+          "n": 1,
+          "total": 1
+        },
+        "cs_transition_boundary": {
+          "mean": 0.4759,
+          "n": 1,
+          "total": 1
         }
       }
     }
@@ -1317,6 +1419,377 @@
           "n_pairs": 3,
           "best_shot": "007_001",
           "worst_shot": "003_001"
+        }
+      ]
+    },
+    {
+      "slot": "H1",
+      "ep_id": "000295ac-8ce0-3b2e-9e26-556cbaca4b88__run264__i50_j98__T600",
+      "title": "H1 · 红光录音棚 · 乐队与阳光马场 (50镜)",
+      "difficulty": "Hard",
+      "num_shots": 50,
+      "in_primary": true,
+      "metrics": {
+        "subject_consistency": {
+          "pillar": "P1 · VBench",
+          "label": "Subject Cons.",
+          "val": 0.9541,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 50
+        },
+        "temporal_flickering": {
+          "pillar": "P1 · VBench",
+          "label": "Flicker",
+          "val": 0.9809,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 50
+        },
+        "motion_smoothness": {
+          "pillar": "P1 · VBench",
+          "label": "Motion Smooth",
+          "val": 0.9936,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 50
+        },
+        "dynamic_degree": {
+          "pillar": "P1 · VBench",
+          "label": "Dynamic",
+          "val": 0.84,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 50
+        },
+        "aesthetic_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Aesthetic",
+          "val": 0.6449,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 50
+        },
+        "imaging_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Imaging",
+          "val": 61.8,
+          "dec": 2,
+          "scale": "0–100",
+          "n": 50
+        },
+        "cs_face": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Face",
+          "val": 0.6608,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 106
+        },
+        "cs_object": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Object",
+          "val": 0.7633,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 84
+        },
+        "cs_transition_boundary": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Transition",
+          "val": 0.4759,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 37
+        }
+      },
+      "baseline_metrics": {},
+      "entities": [
+        {
+          "key": "face_Rowan",
+          "type": "character",
+          "name": "Rowan",
+          "mean": 0.8556,
+          "min": 0.713,
+          "max": 0.9282,
+          "pairwise_median": 0.6763,
+          "n_appearances": 5,
+          "n_pairs": 10,
+          "best_shot": "012_002",
+          "worst_shot": "012_004"
+        },
+        {
+          "key": "face_Clara",
+          "type": "character",
+          "name": "Clara",
+          "mean": 0.7881,
+          "min": 0.5696,
+          "max": 0.8822,
+          "pairwise_median": 0.5831,
+          "n_appearances": 6,
+          "n_pairs": 15,
+          "best_shot": "012_004",
+          "worst_shot": "012_014"
+        },
+        {
+          "key": "face_Sterling",
+          "type": "character",
+          "name": "Sterling",
+          "mean": 0.7699,
+          "min": 0.3711,
+          "max": 0.8838,
+          "pairwise_median": 0.5869,
+          "n_appearances": 7,
+          "n_pairs": 21,
+          "best_shot": "012_005",
+          "worst_shot": "005_002"
+        },
+        {
+          "key": "face_Levi",
+          "type": "character",
+          "name": "Levi",
+          "mean": 0.7564,
+          "min": 0.6509,
+          "max": 0.8267,
+          "pairwise_median": 0.3823,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "001_005",
+          "worst_shot": "012_008"
+        },
+        {
+          "key": "face_Rhys",
+          "type": "character",
+          "name": "Rhys",
+          "mean": 0.7467,
+          "min": 0.5986,
+          "max": 0.8296,
+          "pairwise_median": 0.1903,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "012_010",
+          "worst_shot": "001_001"
+        },
+        {
+          "key": "face_Silas",
+          "type": "character",
+          "name": "Silas",
+          "mean": 0.6887,
+          "min": 0.216,
+          "max": 0.9017,
+          "pairwise_median": 0.4017,
+          "n_appearances": 16,
+          "n_pairs": 120,
+          "best_shot": "005_003",
+          "worst_shot": "012_011"
+        },
+        {
+          "key": "face_Bonnie",
+          "type": "character",
+          "name": "Bonnie",
+          "mean": 0.6462,
+          "min": 0.3527,
+          "max": 0.8244,
+          "pairwise_median": 0.2824,
+          "n_appearances": 8,
+          "n_pairs": 28,
+          "best_shot": "008_001",
+          "worst_shot": "012_001"
+        },
+        {
+          "key": "face_Jesse",
+          "type": "character",
+          "name": "Jesse",
+          "mean": 0.6419,
+          "min": 0.4338,
+          "max": 0.801,
+          "pairwise_median": 0.3053,
+          "n_appearances": 9,
+          "n_pairs": 36,
+          "best_shot": "012_016",
+          "worst_shot": "006_002"
+        },
+        {
+          "key": "face_Casey",
+          "type": "character",
+          "name": "Casey",
+          "mean": 0.623,
+          "min": 0.5069,
+          "max": 0.75,
+          "pairwise_median": 0.2692,
+          "n_appearances": 7,
+          "n_pairs": 21,
+          "best_shot": "012_016",
+          "worst_shot": "011_009"
+        },
+        {
+          "key": "face_Caleb",
+          "type": "character",
+          "name": "Caleb",
+          "mean": 0.5867,
+          "min": 0.2701,
+          "max": 0.7888,
+          "pairwise_median": 0.2544,
+          "n_appearances": 41,
+          "n_pairs": 820,
+          "best_shot": "007_003",
+          "worst_shot": "012_012"
+        },
+        {
+          "key": "object_the acoustic guitar",
+          "type": "object",
+          "name": "the acoustic guitar",
+          "mean": 0.89,
+          "min": 0.89,
+          "max": 0.89,
+          "pairwise_median": 0.5842,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "001_006",
+          "worst_shot": "011_007"
+        },
+        {
+          "key": "object_the two horses",
+          "type": "object",
+          "name": "the two horses",
+          "mean": 0.8698,
+          "min": 0.8465,
+          "max": 0.9042,
+          "pairwise_median": 0.6639,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "012_011",
+          "worst_shot": "012_001"
+        },
+        {
+          "key": "object_the black two-piece suit",
+          "type": "object",
+          "name": "the black two-piece suit",
+          "mean": 0.8449,
+          "min": 0.802,
+          "max": 0.8934,
+          "pairwise_median": 0.6237,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "012_016",
+          "worst_shot": "012_012"
+        },
+        {
+          "key": "object_the white cowboy hat",
+          "type": "object",
+          "name": "the white cowboy hat",
+          "mean": 0.827,
+          "min": 0.508,
+          "max": 0.9035,
+          "pairwise_median": 0.6454,
+          "n_appearances": 14,
+          "n_pairs": 91,
+          "best_shot": "012_007",
+          "worst_shot": "012_014"
+        },
+        {
+          "key": "object_the studio control room wall",
+          "type": "object",
+          "name": "the studio control room wall",
+          "mean": 0.8262,
+          "min": 0.8262,
+          "max": 0.8262,
+          "pairwise_median": 0.3652,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "011_005",
+          "worst_shot": "011_005"
+        },
+        {
+          "key": "object_the white wooden fence",
+          "type": "object",
+          "name": "the white wooden fence",
+          "mean": 0.7869,
+          "min": 0.707,
+          "max": 0.836,
+          "pairwise_median": 0.3561,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "012_017",
+          "worst_shot": "012_001"
+        },
+        {
+          "key": "object_the patterned plaid shirt",
+          "type": "object",
+          "name": "the patterned plaid shirt",
+          "mean": 0.7847,
+          "min": 0.5797,
+          "max": 0.8562,
+          "pairwise_median": 0.5785,
+          "n_appearances": 6,
+          "n_pairs": 15,
+          "best_shot": "012_016",
+          "worst_shot": "012_010"
+        },
+        {
+          "key": "object_the studio glass partition",
+          "type": "object",
+          "name": "the studio glass partition",
+          "mean": 0.7691,
+          "min": 0.6712,
+          "max": 0.8766,
+          "pairwise_median": 0.4408,
+          "n_appearances": 5,
+          "n_pairs": 10,
+          "best_shot": "011_005",
+          "worst_shot": "001_006"
+        },
+        {
+          "key": "object_the vintage studio microphone",
+          "type": "object",
+          "name": "the vintage studio microphone",
+          "mean": 0.7641,
+          "min": 0.3083,
+          "max": 0.8816,
+          "pairwise_median": 0.5711,
+          "n_appearances": 20,
+          "n_pairs": 190,
+          "best_shot": "011_008",
+          "worst_shot": "001_006"
+        },
+        {
+          "key": "object_the aviator sunglasses",
+          "type": "object",
+          "name": "the aviator sunglasses",
+          "mean": 0.7329,
+          "min": 0.6725,
+          "max": 0.7708,
+          "pairwise_median": 0.3693,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "012_012",
+          "worst_shot": "012_009"
+        },
+        {
+          "key": "object_the intense red glow",
+          "type": "object",
+          "name": "the intense red glow",
+          "mean": 0.6691,
+          "min": 0.3623,
+          "max": 0.8455,
+          "pairwise_median": 0.3419,
+          "n_appearances": 16,
+          "n_pairs": 120,
+          "best_shot": "009_001",
+          "worst_shot": "005_002"
+        },
+        {
+          "key": "object_the unlit cigarette",
+          "type": "object",
+          "name": "the unlit cigarette",
+          "mean": 0.6566,
+          "min": 0.5634,
+          "max": 0.7781,
+          "pairwise_median": 0.2642,
+          "n_appearances": 5,
+          "n_pairs": 10,
+          "best_shot": "008_001",
+          "worst_shot": "011_004"
         }
       ]
     }
