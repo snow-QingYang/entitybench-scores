@@ -1,0 +1,1044 @@
+{
+  "title": "EntityBench Scores · Drama_generation (English Neon XHigh)",
+  "generated_at": "2026-12-29 16:31",
+  "harness_name": "drama_en_xhigh_6cases",
+  "harness_label": "Drama_generation (gemini-4-neon-xhigh, effort=xhigh) [drama_en_xhigh_6cases]",
+  "pillars": "Pillar 1 (VBench) + Pillar 2 (GroundingDINO / CLIP / DINOv2 Cross-Shot Consistency)",
+  "agg_primary": {
+    "Overall": {
+      "n_episodes": 2,
+      "n_shots": 25,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9494,
+          "n": 2,
+          "total": 2
+        },
+        "temporal_flickering": {
+          "mean": 0.9911,
+          "n": 2,
+          "total": 2
+        },
+        "motion_smoothness": {
+          "mean": 0.9954,
+          "n": 2,
+          "total": 2
+        },
+        "dynamic_degree": {
+          "mean": 0.3667,
+          "n": 2,
+          "total": 2
+        },
+        "aesthetic_quality": {
+          "mean": 0.5972,
+          "n": 2,
+          "total": 2
+        },
+        "imaging_quality": {
+          "mean": 64.41,
+          "n": 2,
+          "total": 2
+        },
+        "cs_face": {
+          "mean": 0.7176,
+          "n": 2,
+          "total": 2
+        },
+        "cs_object": {
+          "mean": 0.8527,
+          "n": 2,
+          "total": 2
+        },
+        "cs_transition_boundary": {
+          "mean": 0.3314,
+          "n": 2,
+          "total": 2
+        }
+      }
+    },
+    "Easy": {
+      "n_episodes": 1,
+      "n_shots": 10,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9439,
+          "n": 1,
+          "total": 1
+        },
+        "temporal_flickering": {
+          "mean": 0.9912,
+          "n": 1,
+          "total": 1
+        },
+        "motion_smoothness": {
+          "mean": 0.9951,
+          "n": 1,
+          "total": 1
+        },
+        "dynamic_degree": {
+          "mean": 0.4,
+          "n": 1,
+          "total": 1
+        },
+        "aesthetic_quality": {
+          "mean": 0.5983,
+          "n": 1,
+          "total": 1
+        },
+        "imaging_quality": {
+          "mean": 66.39,
+          "n": 1,
+          "total": 1
+        },
+        "cs_face": {
+          "mean": 0.7963,
+          "n": 1,
+          "total": 1
+        },
+        "cs_object": {
+          "mean": 0.9121,
+          "n": 1,
+          "total": 1
+        },
+        "cs_transition_boundary": {
+          "mean": 0.3601,
+          "n": 1,
+          "total": 1
+        }
+      }
+    },
+    "Medium": {
+      "n_episodes": 1,
+      "n_shots": 15,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.955,
+          "n": 1,
+          "total": 1
+        },
+        "temporal_flickering": {
+          "mean": 0.9911,
+          "n": 1,
+          "total": 1
+        },
+        "motion_smoothness": {
+          "mean": 0.9957,
+          "n": 1,
+          "total": 1
+        },
+        "dynamic_degree": {
+          "mean": 0.3333,
+          "n": 1,
+          "total": 1
+        },
+        "aesthetic_quality": {
+          "mean": 0.5961,
+          "n": 1,
+          "total": 1
+        },
+        "imaging_quality": {
+          "mean": 62.44,
+          "n": 1,
+          "total": 1
+        },
+        "cs_face": {
+          "mean": 0.6389,
+          "n": 1,
+          "total": 1
+        },
+        "cs_object": {
+          "mean": 0.7933,
+          "n": 1,
+          "total": 1
+        },
+        "cs_transition_boundary": {
+          "mean": 0.3027,
+          "n": 1,
+          "total": 1
+        }
+      }
+    }
+  },
+  "agg_all": {
+    "Overall": {
+      "n_episodes": 3,
+      "n_shots": 35,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9495,
+          "n": 3,
+          "total": 3
+        },
+        "temporal_flickering": {
+          "mean": 0.9876,
+          "n": 3,
+          "total": 3
+        },
+        "motion_smoothness": {
+          "mean": 0.995,
+          "n": 3,
+          "total": 3
+        },
+        "dynamic_degree": {
+          "mean": 0.3778,
+          "n": 3,
+          "total": 3
+        },
+        "aesthetic_quality": {
+          "mean": 0.6177,
+          "n": 3,
+          "total": 3
+        },
+        "imaging_quality": {
+          "mean": 68.76,
+          "n": 3,
+          "total": 3
+        },
+        "cs_face": {
+          "mean": 0.7164,
+          "n": 3,
+          "total": 3
+        },
+        "cs_object": {
+          "mean": 0.8501,
+          "n": 3,
+          "total": 3
+        },
+        "cs_transition_boundary": {
+          "mean": 0.374,
+          "n": 3,
+          "total": 3
+        }
+      }
+    },
+    "Easy": {
+      "n_episodes": 2,
+      "n_shots": 20,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.9468,
+          "n": 2,
+          "total": 2
+        },
+        "temporal_flickering": {
+          "mean": 0.9859,
+          "n": 2,
+          "total": 2
+        },
+        "motion_smoothness": {
+          "mean": 0.9947,
+          "n": 2,
+          "total": 2
+        },
+        "dynamic_degree": {
+          "mean": 0.4,
+          "n": 2,
+          "total": 2
+        },
+        "aesthetic_quality": {
+          "mean": 0.6285,
+          "n": 2,
+          "total": 2
+        },
+        "imaging_quality": {
+          "mean": 71.92,
+          "n": 2,
+          "total": 2
+        },
+        "cs_face": {
+          "mean": 0.7552,
+          "n": 2,
+          "total": 2
+        },
+        "cs_object": {
+          "mean": 0.8784,
+          "n": 2,
+          "total": 2
+        },
+        "cs_transition_boundary": {
+          "mean": 0.4097,
+          "n": 2,
+          "total": 2
+        }
+      }
+    },
+    "Medium": {
+      "n_episodes": 1,
+      "n_shots": 15,
+      "metrics": {
+        "subject_consistency": {
+          "mean": 0.955,
+          "n": 1,
+          "total": 1
+        },
+        "temporal_flickering": {
+          "mean": 0.9911,
+          "n": 1,
+          "total": 1
+        },
+        "motion_smoothness": {
+          "mean": 0.9957,
+          "n": 1,
+          "total": 1
+        },
+        "dynamic_degree": {
+          "mean": 0.3333,
+          "n": 1,
+          "total": 1
+        },
+        "aesthetic_quality": {
+          "mean": 0.5961,
+          "n": 1,
+          "total": 1
+        },
+        "imaging_quality": {
+          "mean": 62.44,
+          "n": 1,
+          "total": 1
+        },
+        "cs_face": {
+          "mean": 0.6389,
+          "n": 1,
+          "total": 1
+        },
+        "cs_object": {
+          "mean": 0.7933,
+          "n": 1,
+          "total": 1
+        },
+        "cs_transition_boundary": {
+          "mean": 0.3027,
+          "n": 1,
+          "total": 1
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "baseline_label": "old_drama_cn",
+    "overlap_episodes": [
+      "E1",
+      "M1"
+    ],
+    "rows": [
+      {
+        "metric": "subject_consistency",
+        "pillar": "P1 · VBench",
+        "label": "Subject Cons.",
+        "dec": 4,
+        "current": 0.9494,
+        "baseline": 0.953,
+        "delta": -0.0036,
+        "n": 2
+      },
+      {
+        "metric": "temporal_flickering",
+        "pillar": "P1 · VBench",
+        "label": "Flicker",
+        "dec": 4,
+        "current": 0.9911,
+        "baseline": 0.992,
+        "delta": -0.0009,
+        "n": 2
+      },
+      {
+        "metric": "motion_smoothness",
+        "pillar": "P1 · VBench",
+        "label": "Motion Smooth",
+        "dec": 4,
+        "current": 0.9954,
+        "baseline": 0.9959,
+        "delta": -0.0004,
+        "n": 2
+      },
+      {
+        "metric": "dynamic_degree",
+        "pillar": "P1 · VBench",
+        "label": "Dynamic",
+        "dec": 4,
+        "current": 0.3667,
+        "baseline": 0.3667,
+        "delta": 0.0,
+        "n": 2
+      },
+      {
+        "metric": "aesthetic_quality",
+        "pillar": "P1 · VBench",
+        "label": "Aesthetic",
+        "dec": 4,
+        "current": 0.5972,
+        "baseline": 0.5898,
+        "delta": 0.0073,
+        "n": 2
+      },
+      {
+        "metric": "imaging_quality",
+        "pillar": "P1 · VBench",
+        "label": "Imaging",
+        "dec": 2,
+        "current": 64.41,
+        "baseline": 62.42,
+        "delta": 1.99,
+        "n": 2
+      },
+      {
+        "metric": "cs_face",
+        "pillar": "P2 · DINOv2",
+        "label": "CS-Face",
+        "dec": 4,
+        "current": 0.7176,
+        "baseline": 0.7115,
+        "delta": 0.0061,
+        "n": 2
+      },
+      {
+        "metric": "cs_object",
+        "pillar": "P2 · DINOv2",
+        "label": "CS-Object",
+        "dec": 4,
+        "current": 0.8527,
+        "baseline": 0.8427,
+        "delta": 0.0101,
+        "n": 2
+      },
+      {
+        "metric": "cs_transition_boundary",
+        "pillar": "P2 · DINOv2",
+        "label": "CS-Transition",
+        "dec": 4,
+        "current": 0.3314,
+        "baseline": 0.232,
+        "delta": 0.0995,
+        "n": 2
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "slot": "E1",
+      "ep_id": "00041a05-ac37-3f78-bdb6-44822213d4b2__run560__i100_j120__T240",
+      "title": "E1 · 红厅科幻 · Cyra 机甲与实验室",
+      "difficulty": "Easy",
+      "num_shots": 10,
+      "in_primary": true,
+      "metrics": {
+        "subject_consistency": {
+          "pillar": "P1 · VBench",
+          "label": "Subject Cons.",
+          "val": 0.9439,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "temporal_flickering": {
+          "pillar": "P1 · VBench",
+          "label": "Flicker",
+          "val": 0.9912,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "motion_smoothness": {
+          "pillar": "P1 · VBench",
+          "label": "Motion Smooth",
+          "val": 0.9951,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "dynamic_degree": {
+          "pillar": "P1 · VBench",
+          "label": "Dynamic",
+          "val": 0.4,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "aesthetic_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Aesthetic",
+          "val": 0.5983,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "imaging_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Imaging",
+          "val": 66.39,
+          "dec": 2,
+          "scale": "0–100",
+          "n": 10
+        },
+        "cs_face": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Face",
+          "val": 0.7963,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 24
+        },
+        "cs_object": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Object",
+          "val": 0.9121,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 9
+        },
+        "cs_transition_boundary": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Transition",
+          "val": 0.3601,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 6
+        }
+      },
+      "baseline_metrics": {
+        "subject_consistency": 0.9601,
+        "temporal_flickering": 0.9931,
+        "motion_smoothness": 0.9959,
+        "dynamic_degree": 0.2,
+        "aesthetic_quality": 0.5812,
+        "imaging_quality": 67.02,
+        "cs_face": 0.8038,
+        "cs_object": 0.904,
+        "cs_transition_boundary": 0.2528
+      },
+      "entities": [
+        {
+          "key": "face_Jaxon",
+          "type": "character",
+          "name": "Jaxon",
+          "mean": 0.9639,
+          "min": 0.9639,
+          "max": 0.9639,
+          "pairwise_median": 0.8584,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "002_001",
+          "worst_shot": "001_001"
+        },
+        {
+          "key": "face_Omar",
+          "type": "character",
+          "name": "Omar",
+          "mean": 0.9272,
+          "min": 0.9272,
+          "max": 0.9272,
+          "pairwise_median": 0.7193,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "004_007",
+          "worst_shot": "004_001"
+        },
+        {
+          "key": "face_Riley",
+          "type": "character",
+          "name": "Riley",
+          "mean": 0.8646,
+          "min": 0.8646,
+          "max": 0.8646,
+          "pairwise_median": 0.4949,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "004_007",
+          "worst_shot": "001_001"
+        },
+        {
+          "key": "face_Kai",
+          "type": "character",
+          "name": "Kai",
+          "mean": 0.798,
+          "min": 0.6106,
+          "max": 0.8986,
+          "pairwise_median": 0.496,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "004_003",
+          "worst_shot": "002_001"
+        },
+        {
+          "key": "face_Leo",
+          "type": "character",
+          "name": "Leo",
+          "mean": 0.7756,
+          "min": 0.7411,
+          "max": 0.8338,
+          "pairwise_median": 0.4573,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "004_007",
+          "worst_shot": "004_003"
+        },
+        {
+          "key": "face_Victor",
+          "type": "character",
+          "name": "Victor",
+          "mean": 0.7398,
+          "min": 0.6328,
+          "max": 0.8478,
+          "pairwise_median": 0.4796,
+          "n_appearances": 8,
+          "n_pairs": 28,
+          "best_shot": "004_004",
+          "worst_shot": "004_006"
+        },
+        {
+          "key": "face_Kaito",
+          "type": "character",
+          "name": "Kaito",
+          "mean": 0.7206,
+          "min": 0.6947,
+          "max": 0.7404,
+          "pairwise_median": 0.2659,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "004_002",
+          "worst_shot": "004_005"
+        },
+        {
+          "key": "object_the interlocking plate armor",
+          "type": "object",
+          "name": "the interlocking plate armor",
+          "mean": 0.9421,
+          "min": 0.9421,
+          "max": 0.9421,
+          "pairwise_median": 0.775,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "002_001",
+          "worst_shot": "001_001"
+        },
+        {
+          "key": "object_the light grey blazer",
+          "type": "object",
+          "name": "the light grey blazer",
+          "mean": 0.9341,
+          "min": 0.9341,
+          "max": 0.9341,
+          "pairwise_median": 0.7449,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "004_003",
+          "worst_shot": "004_003"
+        },
+        {
+          "key": "object_the kinetic sculpture shelf",
+          "type": "object",
+          "name": "the kinetic sculpture shelf",
+          "mean": 0.8915,
+          "min": 0.8915,
+          "max": 0.8915,
+          "pairwise_median": 0.5895,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "004_002",
+          "worst_shot": "004_005"
+        },
+        {
+          "key": "object_the red and blue armor",
+          "type": "object",
+          "name": "the red and blue armor",
+          "mean": 0.8913,
+          "min": 0.8642,
+          "max": 0.914,
+          "pairwise_median": 0.6798,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "002_001",
+          "worst_shot": "003_001"
+        }
+      ]
+    },
+    {
+      "slot": "E2",
+      "ep_id": "0003bef7-1bb2-33ef-8788-20aa349db944__run474__i25_j57__T420",
+      "title": "E2 · 殖民旧城 · 军官密档与日石遗迹",
+      "difficulty": "Easy",
+      "num_shots": 10,
+      "in_primary": false,
+      "metrics": {
+        "subject_consistency": {
+          "pillar": "P1 · VBench",
+          "label": "Subject Cons.",
+          "val": 0.9497,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "temporal_flickering": {
+          "pillar": "P1 · VBench",
+          "label": "Flicker",
+          "val": 0.9806,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "motion_smoothness": {
+          "pillar": "P1 · VBench",
+          "label": "Motion Smooth",
+          "val": 0.9942,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "dynamic_degree": {
+          "pillar": "P1 · VBench",
+          "label": "Dynamic",
+          "val": 0.4,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "aesthetic_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Aesthetic",
+          "val": 0.6587,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 10
+        },
+        "imaging_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Imaging",
+          "val": 77.46,
+          "dec": 2,
+          "scale": "0–100",
+          "n": 10
+        },
+        "cs_face": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Face",
+          "val": 0.7141,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 23
+        },
+        "cs_object": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Object",
+          "val": 0.8448,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 12
+        },
+        "cs_transition_boundary": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Transition",
+          "val": 0.4593,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 5
+        }
+      },
+      "baseline_metrics": {},
+      "entities": [
+        {
+          "key": "face_Elias",
+          "type": "character",
+          "name": "Elias",
+          "mean": 0.8156,
+          "min": 0.8156,
+          "max": 0.8156,
+          "pairwise_median": 0.3304,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "003_001",
+          "worst_shot": "003_006"
+        },
+        {
+          "key": "face_Priya",
+          "type": "character",
+          "name": "Priya",
+          "mean": 0.7225,
+          "min": 0.49,
+          "max": 0.8225,
+          "pairwise_median": 0.4316,
+          "n_appearances": 9,
+          "n_pairs": 36,
+          "best_shot": "005_001",
+          "worst_shot": "002_001"
+        },
+        {
+          "key": "face_Anjali",
+          "type": "character",
+          "name": "Anjali",
+          "mean": 0.7189,
+          "min": 0.6233,
+          "max": 0.8051,
+          "pairwise_median": 0.4371,
+          "n_appearances": 6,
+          "n_pairs": 15,
+          "best_shot": "003_004",
+          "worst_shot": "003_002"
+        },
+        {
+          "key": "face_Arthur",
+          "type": "character",
+          "name": "Arthur",
+          "mean": 0.6628,
+          "min": 0.5499,
+          "max": 0.7761,
+          "pairwise_median": 0.2783,
+          "n_appearances": 6,
+          "n_pairs": 15,
+          "best_shot": "003_004",
+          "worst_shot": "004_001"
+        },
+        {
+          "key": "object_the horse-drawn carriage",
+          "type": "object",
+          "name": "the horse-drawn carriage",
+          "mean": 0.954,
+          "min": 0.954,
+          "max": 0.954,
+          "pairwise_median": 0.8204,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "003_006",
+          "worst_shot": "003_005"
+        },
+        {
+          "key": "object_the wrought-iron cafe table",
+          "type": "object",
+          "name": "the wrought-iron cafe table",
+          "mean": 0.8612,
+          "min": 0.8068,
+          "max": 0.8988,
+          "pairwise_median": 0.6235,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "003_003",
+          "worst_shot": "003_004"
+        },
+        {
+          "key": "object_the vintage black convertible",
+          "type": "object",
+          "name": "the vintage black convertible",
+          "mean": 0.8133,
+          "min": 0.8133,
+          "max": 0.8133,
+          "pairwise_median": 0.323,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "003_005",
+          "worst_shot": "003_006"
+        },
+        {
+          "key": "object_the twin-lens reflex camera",
+          "type": "object",
+          "name": "the twin-lens reflex camera",
+          "mean": 0.8123,
+          "min": 0.8123,
+          "max": 0.8123,
+          "pairwise_median": 0.3196,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "003_004",
+          "worst_shot": "003_002"
+        },
+        {
+          "key": "object_the bright yellow turban",
+          "type": "object",
+          "name": "the bright yellow turban",
+          "mean": 0.7669,
+          "min": 0.7669,
+          "max": 0.7669,
+          "pairwise_median": 0.1761,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "001_001",
+          "worst_shot": "005_001"
+        }
+      ]
+    },
+    {
+      "slot": "M1",
+      "ep_id": "0002e8e1-2ab4-3451-878a-8ab2a6599d8d__run323__i0_j14__T180",
+      "title": "M1 · 哥特书房 · 红烛阁楼谜案",
+      "difficulty": "Medium",
+      "num_shots": 15,
+      "in_primary": true,
+      "metrics": {
+        "subject_consistency": {
+          "pillar": "P1 · VBench",
+          "label": "Subject Cons.",
+          "val": 0.955,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "temporal_flickering": {
+          "pillar": "P1 · VBench",
+          "label": "Flicker",
+          "val": 0.9911,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "motion_smoothness": {
+          "pillar": "P1 · VBench",
+          "label": "Motion Smooth",
+          "val": 0.9957,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "dynamic_degree": {
+          "pillar": "P1 · VBench",
+          "label": "Dynamic",
+          "val": 0.3333,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "aesthetic_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Aesthetic",
+          "val": 0.5961,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "imaging_quality": {
+          "pillar": "P1 · VBench",
+          "label": "Imaging",
+          "val": 62.44,
+          "dec": 2,
+          "scale": "0–100",
+          "n": 15
+        },
+        "cs_face": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Face",
+          "val": 0.6389,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 15
+        },
+        "cs_object": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Object",
+          "val": 0.7933,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 16
+        },
+        "cs_transition_boundary": {
+          "pillar": "P2 · DINOv2",
+          "label": "CS-Transition",
+          "val": 0.3027,
+          "dec": 4,
+          "scale": "0–1",
+          "n": 6
+        }
+      },
+      "baseline_metrics": {
+        "subject_consistency": 0.946,
+        "temporal_flickering": 0.991,
+        "motion_smoothness": 0.9958,
+        "dynamic_degree": 0.5333,
+        "aesthetic_quality": 0.5985,
+        "imaging_quality": 57.82,
+        "cs_face": 0.6192,
+        "cs_object": 0.7813,
+        "cs_transition_boundary": 0.2111
+      },
+      "entities": [
+        {
+          "key": "face_Marco",
+          "type": "character",
+          "name": "Marco",
+          "mean": 0.8034,
+          "min": 0.8034,
+          "max": 0.8034,
+          "pairwise_median": 0.291,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "001_002",
+          "worst_shot": "008_001"
+        },
+        {
+          "key": "face_Julian",
+          "type": "character",
+          "name": "Julian",
+          "mean": 0.6136,
+          "min": 0.2719,
+          "max": 0.7955,
+          "pairwise_median": 0.3399,
+          "n_appearances": 13,
+          "n_pairs": 78,
+          "best_shot": "004_003",
+          "worst_shot": "002_001"
+        },
+        {
+          "key": "object_the green banker's lamp",
+          "type": "object",
+          "name": "the green banker's lamp",
+          "mean": 0.9772,
+          "min": 0.9772,
+          "max": 0.9772,
+          "pairwise_median": 0.9097,
+          "n_appearances": 2,
+          "n_pairs": 1,
+          "best_shot": "001_001",
+          "worst_shot": "001_003"
+        },
+        {
+          "key": "object_the red pillar candle",
+          "type": "object",
+          "name": "the red pillar candle",
+          "mean": 0.8093,
+          "min": 0.6339,
+          "max": 0.89,
+          "pairwise_median": 0.5147,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "006_001",
+          "worst_shot": "004_001"
+        },
+        {
+          "key": "object_the white shirt and black vest",
+          "type": "object",
+          "name": "the white shirt and black vest",
+          "mean": 0.7615,
+          "min": 0.72,
+          "max": 0.8023,
+          "pairwise_median": 0.4174,
+          "n_appearances": 4,
+          "n_pairs": 6,
+          "best_shot": "001_003",
+          "worst_shot": "004_002"
+        },
+        {
+          "key": "object_the ornate writing desk",
+          "type": "object",
+          "name": "the ornate writing desk",
+          "mean": 0.7548,
+          "min": 0.6937,
+          "max": 0.8175,
+          "pairwise_median": 0.3579,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "001_003",
+          "worst_shot": "001_002"
+        },
+        {
+          "key": "object_the skeletal candle holders",
+          "type": "object",
+          "name": "the skeletal candle holders",
+          "mean": 0.7303,
+          "min": 0.686,
+          "max": 0.7782,
+          "pairwise_median": 0.3081,
+          "n_appearances": 3,
+          "n_pairs": 3,
+          "best_shot": "001_001",
+          "worst_shot": "002_001"
+        }
+      ]
+    }
+  ]
+}
