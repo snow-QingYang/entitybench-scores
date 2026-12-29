@@ -1,6 +1,6 @@
 {
   "title": "EntityBench Scores · Drama_generation (English Neon XHigh)",
-  "generated_at": "2026-12-30 05:54",
+  "generated_at": "2026-12-30 06:00",
   "harness_name": "drama_en_xhigh_6cases",
   "harness_label": "Drama_generation (gemini-4-neon-xhigh, effort=xhigh) [drama_en_xhigh_6cases]",
   "pillars": "Pillar 1 (VBench) + Pillar 2 (GroundingDINO / CLIP / DINOv2 Cross-Shot Consistency)",
